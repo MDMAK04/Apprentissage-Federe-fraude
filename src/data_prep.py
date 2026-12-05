@@ -149,11 +149,7 @@ def build_datasets(
         n_take = min(max_fraud_per_type_test, len(f_pool))
         test_fraud_parts.append(f_pool.sample(n=n_take, random_state=random_state + 200 + f_type))
 
-    test_global = (
-        pd.concat([test_normal, *test_fraud_parts], ignore_index=True)
-        .sample(frac=1.0, random_state=random_state + 300)
-        .reset_index(drop=True)
-    )
+    test_global = test_enriched.sample(frac=1.0, random_state=random_state + 300).reset_index(drop=True)
 
     processed_clients, processed_test = encode_and_clean(client_frames, test_global)
 
