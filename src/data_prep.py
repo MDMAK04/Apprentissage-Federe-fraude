@@ -111,8 +111,6 @@ def build_datasets(
     output_dir: Path = Path("data/processed"),
     n_normal_per_client: int = 12_000,
     max_fraud_per_client: int = 1_800,
-    n_normal_test: int = 15_000,
-    max_fraud_per_type_test: int = 600,
     random_state: int = 42,
 ) -> None:
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -140,15 +138,7 @@ def build_datasets(
         )
         client_frames.append(client_df)
 
-    normal_test_pool = test_enriched[test_enriched["is_fraud"] == 0]
-    test_normal = normal_test_pool.sample(n=n_normal_test, random_state=random_state + 100)
-
-    test_fraud_parts = []
-    for f_type in [1, 2, 3]:
-        f_pool = test_enriched[(test_enriched["is_fraud"] == 1) & (test_enriched["fraud_type"] == f_type)]
-        n_take = min(max_fraud_per_type_test, len(f_pool))
-        test_fraud_parts.append(f_pool.sample(n=n_take, random_state=random_state + 200 + f_type))
-
+    # Jeu de test global : conserve l'intégralité de fraudTest.csv sans sous-échantillonnage
     test_global = test_enriched.sample(frac=1.0, random_state=random_state + 300).reset_index(drop=True)
 
     processed_clients, processed_test = encode_and_clean(client_frames, test_global)
@@ -164,7 +154,6 @@ def build_datasets(
     test_fraud_rate = processed_test["is_fraud"].mean() * 100
     print(f"Sauvegardé {test_out_file} -> shape={processed_test.shape}, taux_fraude={test_fraud_rate:.2f}%")
 
-
 if __name__ == "__main__":
     build_datasets()
 
@@ -174,5 +163,5 @@ if __name__ == "__main__":
 Sauvegardé data\processed\client_1.csv -> shape=(13800, 14), taux_fraude=13.04%
 Sauvegardé data\processed\client_2.csv -> shape=(13800, 14), taux_fraude=13.04%
 Sauvegardé data\processed\client_3.csv -> shape=(13800, 14), taux_fraude=13.04%
-Sauvegardé data\processed\test_global.csv -> shape=(16761, 14), taux_fraude=10.51%
+Sauvegardé data\processed\test_global.csv -> shape=(555719, 14), taux_fraude=0.39%
 '''
