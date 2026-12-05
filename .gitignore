@@ -1,0 +1,13 @@
+data/raw/*.csv
+data/processed/*.pkl
+data/processed/*.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+*.tar.gz
+data/raw/
+results/
+__pycache__/
