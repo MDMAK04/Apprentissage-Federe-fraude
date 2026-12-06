@@ -1,4 +1,4 @@
-# Détection de Fraude Bancaire par Apprentissage Fédéré Horizontal (FL) : Performance, Convergence et Robustesse Adversariale
+# Détection de fraude bancaire par apprentissage fédéré : comparaison d'agrégations et évaluation sous attaques et défenses.
 
 Ce projet présente une étude expérimentale complète de **l'apprentissage fédéré horizontal (Horizontal Federated Learning)** appliqué à la détection de transactions bancaires frauduleuses. L'objectif est d'évaluer le compromis entre **confidentialité des données**, **qualité de détection sur données fortement déséquilibrées et Non-IID**, **temps de convergence**, et **résilience face aux attaques byzantines et d'empoisonnement**.
 
