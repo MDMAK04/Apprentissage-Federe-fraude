@@ -1,0 +1,256 @@
+{
+  "run_id": "atk_model_poisoning__def_none",
+  "attack": "model_poisoning",
+  "defense": "none",
+  "duration_sec": 59.34,
+  "final_metrics": {
+    "f1": 0.0,
+    "recall": 0.0,
+    "precision": 0.0,
+    "auc_pr": 0.099,
+    "backdoor_asr": null,
+    "round": 30
+  },
+  "history": [
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 1
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 2
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 3
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 4
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 5
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 6
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 7
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 8
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 9
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 10
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 11
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 12
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 13
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 14
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 15
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 16
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 17
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 18
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 19
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 20
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 21
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 22
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 23
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 24
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 25
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 26
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 27
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 28
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 29
+    },
+    {
+      "f1": 0.0,
+      "recall": 0.0,
+      "precision": 0.0,
+      "auc_pr": 0.099,
+      "backdoor_asr": null,
+      "round": 30
+    }
+  ]
+}

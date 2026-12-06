@@ -9,5 +9,4 @@ venv/
 .DS_Store
 *.tar.gz
 data/raw/
-results/
 __pycache__/
