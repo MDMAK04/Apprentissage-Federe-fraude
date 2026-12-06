@@ -104,7 +104,7 @@ Pour tester la robustesse du système fédéré, **1 client sur 3 (`client_1`)**
   4. `model_poisoning` : Inversion et amplification agressive du vecteur de mise à jour locale ($\text{scale} = -5.0$).
 * **Défenses** :
   1. `none` : Agrégation standard pondérée sans filtrage.
-  2. `gradient_clipping` : Écrêtage de la norme L2 des mises à jour ($\text{max\_norm} = 2.0$).
+  2. `gradient_clipping` : Écrêtage de la norme L2 des mises à jour `max_norm = 2.0`.
   3. `krum` : Sélection géométrique de la mise à jour la plus proche de ses voisins ($f = 1$ client byzantin).
   4. `median` : Agrégation robuste par médiane coordonnée par coordonnée.
 
